@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "109163971154",
+    "project_id": "plant-project-cbe9c",
+    "storage_bucket": "plant-project-cbe9c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:109163971154:android:c1b55398ea342be579158b",
+        "android_client_info": {
+          "package_name": "com.example.enaya_care"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuJL77MiiaV-QwhVC2SWHsaf2iv9dXgkA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
